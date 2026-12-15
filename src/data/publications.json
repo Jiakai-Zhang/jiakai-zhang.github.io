@@ -104,6 +104,16 @@
     "category": "AI for Science",
     "papers": [
       {
+        "title": "Machine learning enables full Bayesian inference for spinning extreme-mass-ratio inspirals",
+        "authors": "Bo Liang, Minghui Du, Zhenwei Lyu, Hanlin Song, Jiakai Zhang, Weichen Qin, Chia-Jui Chou, Yi Yang, Jingyi Yu, Ziren Luo, Mingming Sun, Peng Xu, Yue-Liang Wu",
+        "self": "Jiakai Zhang",
+        "venue": "arXiv 2026",
+        "year": 2026,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.31916"
+        }
+      },
+      {
         "title": "Physics-Informed Implicit Neural Representations in Biomedical Tomography: Principles, Applications, and Reliability",
         "authors": "Yuyao Zhang, Qing Wu, Tianqi Yu, Xuanyu Tian, Xin Shen, Xin Li, Jiayue Chu, Guoyan Lao, Haoyuan Le, Chenhe Du, Bowen Li, Jiangjie Wu, Peifu Liu, Jiakai Zhang, Weijia Zhao, Wuwei Ren, Xiran Cai, Rui Zheng, Dong Liang, Jingyi Yu, Hongen Liao, Hongjiang Wei",
         "self": "Jiakai Zhang",
